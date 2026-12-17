@@ -1,0 +1,6 @@
+{
+  "name": "PDFNEXUS AI",
+  "description": "All-in-one AI-powered PDF compression, conversion, editing, and document intelligence studio with real-time analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
