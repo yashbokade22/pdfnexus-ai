@@ -1,20 +1,11 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# PDFNEXUS AI
 
-# Run and deploy your AI Studio app
+All-in-one AI-powered PDF compression, conversion, editing, and document intelligence platform.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/28c61024-1cfb-4996-b484-5657a762c0a5
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- **Fast Compress & Analytics:** Client-side PDF optimization with real-time bandwidth reduction telemetry.
+- **PDF Management Tools:** Merge, split, extract, remove, rotate, organize, watermark, add page numbers, and clean PDFs.
+- **Conversion Studio:** Convert between PDF, Word (`.docx` / `.doc`), PowerPoint (`.pptx`), Excel (`.xlsx`), images (`.jpg` / `.png`), and plain text.
+- **AI PDF Lab:** Chat with documents, summarize, translate, generate study notes & quizzes, explain complex clauses, extract structured tables, compare PDFs, run OCR, and generate reports.
+- **Interactive Editor:** Inline PDF line editing, annotations, highlighting, shapes, whiteout, signatures, MS Word mode, and 16:9 PowerPoint slide editing.
